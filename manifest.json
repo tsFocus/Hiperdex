@@ -1,0 +1,14 @@
+{
+  "id": "hiperdex",
+  "name": "HiperDEX",
+  "version": "1.0.0",
+  "manifestURI": "https://your-domain.tld/api/extensions/manga-providers/hiperdex/hiperdex.json",
+  "language": "typescript",
+  "type": "manga-provider",
+  "description": "Manga provider for HiperDEX.",
+  "author": "You",
+  "icon": "https://hiperdex.com/wp-content/uploads/2020/xx/icon.png",
+  "website": "https://hiperdex.com",
+  "lang": "en",
+  "payload": "/// <reference path=\\\"../manga-provider.d.ts\\\" />\\n/// <reference path=\\\"../../core.d.ts\\\" />\\n\\nclass Provider implements MangaProvider { ... }"
+}
